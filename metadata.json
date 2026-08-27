@@ -1,0 +1,6 @@
+{
+  "name": "Tamizhosai",
+  "description": "Listen, understand, and learn classical Tamil literature across Sangam, Ettuthokai, Pathupattu, Thirukkural, and the Five Great Epics with Tamil Nanban AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
